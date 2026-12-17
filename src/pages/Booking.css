@@ -1,0 +1,2 @@
+/* Booking page. Section styles are shared in src/components/Sections.css; add page-specific rules here. */
+.booking { min-height: 60vh; }
